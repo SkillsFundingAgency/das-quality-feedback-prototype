@@ -11,7 +11,7 @@
     "@govuk-prototype-kit/task-list": "2.0.0",
     "accessible-autocomplete": "^2.0.4",
     "govuk-frontend": "5.2.0",
-    "govuk-prototype-kit": "13.16.0",
+    "govuk-prototype-kit": "13.20.5",
     "jquery": "3.7.1",
     "notifications-node-client": "8.0.0"
   }
